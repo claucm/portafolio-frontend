@@ -5,6 +5,8 @@ const nav = document.querySelector("[data-nav]");
 const year = document.querySelector("[data-year]");
 const filterButtons = document.querySelectorAll("[data-filter]");
 const projectCards = document.querySelectorAll("[data-category]");
+const carousels = document.querySelectorAll("[data-carousel]");
+const wordpressCarousels = document.querySelectorAll("[data-wp-carousel]");
 
 if (year) {
   year.textContent = new Date().getFullYear();
@@ -36,6 +38,100 @@ filterButtons.forEach((button) => {
       card.classList.toggle("hidden", !shouldShow);
     });
   });
+});
+
+carousels.forEach((carousel) => {
+  const track = carousel.querySelector("[data-carousel-track]");
+  const slides = [...track.querySelectorAll("img")];
+  const previous = carousel.querySelector("[data-carousel-prev]");
+  const next = carousel.querySelector("[data-carousel-next]");
+  const status = carousel.querySelector("[data-carousel-status]");
+  let current = 0;
+  let intervalId;
+
+  const render = () => {
+    slides.forEach((slide) => {
+      slide.style.transform = `translateX(-${current * 100}%)`;
+    });
+    if (status) {
+      status.textContent = `${current + 1} / ${slides.length}`;
+    }
+  };
+
+  const goTo = (index) => {
+    current = (index + slides.length) % slides.length;
+    render();
+  };
+
+  const start = () => {
+    intervalId = window.setInterval(() => goTo(current + 1), 3600);
+  };
+
+  const restart = () => {
+    window.clearInterval(intervalId);
+    start();
+  };
+
+  previous?.addEventListener("click", () => {
+    goTo(current - 1);
+    restart();
+  });
+
+  next?.addEventListener("click", () => {
+    goTo(current + 1);
+    restart();
+  });
+
+  render();
+  start();
+});
+
+wordpressCarousels.forEach((carousel) => {
+  const slides = [...carousel.querySelectorAll(".wordpress-slide")];
+  const previous = carousel.querySelector("[data-wp-carousel-prev]");
+  const next = carousel.querySelector("[data-wp-carousel-next]");
+  const status = carousel.querySelector("[data-wp-carousel-status]");
+  let current = 0;
+  let intervalId;
+
+  const render = () => {
+    slides.forEach((slide) => {
+      slide.style.transform = `translateX(-${current * 100}%)`;
+    });
+    if (status) {
+      status.textContent = `${current + 1} / ${slides.length}`;
+    }
+  };
+
+  const goTo = (index) => {
+    current = (index + slides.length) % slides.length;
+    render();
+  };
+
+  const start = () => {
+    intervalId = window.setTimeout(() => {
+      goTo(current + 1);
+      start();
+    }, 6200);
+  };
+
+  const restart = () => {
+    window.clearTimeout(intervalId);
+    start();
+  };
+
+  previous?.addEventListener("click", () => {
+    goTo(current - 1);
+    restart();
+  });
+
+  next?.addEventListener("click", () => {
+    goTo(current + 1);
+    restart();
+  });
+
+  render();
+  start();
 });
 
 const canvas = document.querySelector("[data-hero-canvas]");

@@ -473,8 +473,227 @@ h3 {
   background: linear-gradient(135deg, rgba(96, 165, 250, 0.32), rgba(20, 184, 166, 0.18));
 }
 
+.wordpress-showcase {
+  position: relative;
+}
+
+.wordpress-carousel {
+  position: relative;
+  min-height: 380px;
+  padding: 22px;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(96, 165, 250, 0.24), rgba(20, 184, 166, 0.16)),
+    rgba(7, 17, 31, 0.72);
+}
+
+.wordpress-carousel::before {
+  content: "";
+  position: absolute;
+  inset: 28px 24px 74px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px 10px 4px 4px;
+  background: #050b14;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.36);
+}
+
+.wordpress-carousel::after {
+  content: "";
+  position: absolute;
+  right: 54px;
+  bottom: 54px;
+  left: 54px;
+  height: 12px;
+  border-radius: 0 0 18px 18px;
+  background: linear-gradient(90deg, #6b7280, #d1d5db, #6b7280);
+  opacity: 0.9;
+}
+
+.wordpress-badges {
+  position: absolute;
+  inset: 18px;
+  z-index: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  align-items: end;
+  opacity: 0.48;
+}
+
+.wordpress-badges span {
+  display: grid;
+  place-items: center;
+  min-height: 74px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: var(--radius);
+  background: rgba(7, 17, 31, 0.44);
+  color: var(--text);
+  font-weight: 900;
+}
+
+.wordpress-carousel-track {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid rgba(34, 211, 238, 0.22);
+  background: rgba(34, 211, 238, 0.16);
+}
+
+.wordpress-slide {
+  flex: 0 0 100%;
+  display: grid;
+  place-items: center;
+  min-width: 100%;
+  background:
+    linear-gradient(135deg, rgba(34, 211, 238, 0.16), rgba(255, 255, 255, 0.06)),
+    rgba(7, 17, 31, 0.72);
+  transition: transform 520ms ease;
+}
+
+.wordpress-slide img,
+.wordpress-slide video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.wordpress-slide video {
+  object-fit: cover;
+}
+
+.wordpress-carousel-controls {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(7, 17, 31, 0.76);
+  backdrop-filter: blur(12px);
+}
+
+.wordpress-carousel-controls button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--cyan);
+  color: #06202d;
+  cursor: pointer;
+  font-size: 1.35rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.wordpress-carousel-controls span {
+  min-width: 42px;
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 900;
+  text-align: center;
+}
+
 .visual-app {
   background: linear-gradient(135deg, rgba(251, 113, 133, 0.32), rgba(245, 158, 11, 0.18));
+}
+
+.apps-showcase {
+  position: relative;
+}
+
+.app-carousel {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 360px;
+  padding: 22px;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(251, 113, 133, 0.22), rgba(34, 211, 238, 0.18)),
+    rgba(7, 17, 31, 0.68);
+}
+
+.app-carousel::before {
+  content: "";
+  position: absolute;
+  inset: 18px auto 18px 50%;
+  width: 190px;
+  border: 9px solid #111827;
+  border-radius: 34px;
+  background: #050b14;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.4);
+  transform: translateX(-50%);
+}
+
+.app-carousel-track {
+  position: relative;
+  z-index: 1;
+  align-items: center;
+  display: flex;
+  width: min(190px, 58vw);
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  background: #050b14;
+  border-radius: 25px;
+}
+
+.app-carousel-track img {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 480ms ease;
+}
+
+.app-carousel-controls {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(7, 17, 31, 0.72);
+  backdrop-filter: blur(12px);
+}
+
+.app-carousel-controls button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--cyan);
+  color: #06202d;
+  cursor: pointer;
+  font-size: 1.35rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.app-carousel-controls span {
+  min-width: 42px;
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 900;
+  text-align: center;
 }
 
 .visual-forms {
@@ -878,6 +1097,42 @@ h3 {
 
   .project-visual span {
     min-height: 52px;
+  }
+
+  .app-carousel {
+    min-height: 430px;
+  }
+
+  .wordpress-carousel {
+    min-height: 330px;
+    padding: 16px;
+  }
+
+  .wordpress-carousel::before {
+    inset: 18px 16px 62px;
+  }
+
+  .wordpress-carousel::after {
+    right: 44px;
+    bottom: 46px;
+    left: 44px;
+  }
+
+  .wordpress-badges {
+    grid-template-columns: 1fr;
+    opacity: 0.34;
+  }
+
+  .wordpress-badges span {
+    min-height: 50px;
+  }
+
+  .app-carousel::before {
+    width: 210px;
+  }
+
+  .app-carousel-track {
+    width: min(210px, 70vw);
   }
 
   .process-section {
