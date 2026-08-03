@@ -3,327 +3,193 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Portafolio 3D de Claudia Milena Manrique Alvarado, Ingeniera Mecatrónica y Web Developer con experiencia en WordPress, Laravel, frontend, SEO y administración web.">
-    <meta name="theme-color" content="#07111f">
-    <title>Claudia Milena Manrique Alvarado | Frontend Web Developer</title>
+    <meta name="description" content="Portafolio de Claudia Manrique, desarrolladora frontend con experiencia en Angular, JavaScript, WordPress, Laravel y soluciones web institucionales.">
+    <meta name="theme-color" content="#f3f7fb">
+    <meta property="og:title" content="Claudia Manrique | Desarrolladora Frontend">
+    <meta property="og:description" content="Experiencia, proyectos y soluciones web desarrolladas para instituciones educativas y entidades públicas.">
+    <title>Claudia Manrique | Desarrolladora Frontend</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=3d2">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=4">
   </head>
   <body>
-    <header class="site-header">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header" data-header>
       <a class="brand" href="#inicio" aria-label="Ir al inicio">
         <span class="brand-mark">CM</span>
         <span>Claudia Manrique</span>
       </a>
-
       <button class="menu-button" type="button" aria-label="Abrir menú" aria-expanded="false" data-menu-button>
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span><span></span>
       </button>
-
-      <nav class="site-nav" data-nav>
-        <a href="#perfil">Perfil</a>
+      <nav class="site-nav" data-nav aria-label="Navegación principal">
         <a href="#proyectos">Proyectos</a>
-        <a href="#stack">Stack</a>
-        <a href="#contacto">Contacto</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#perfil">Perfil</a>
+        <a class="nav-cta" href="#contacto">Contacto</a>
       </nav>
     </header>
 
-    <main>
+    <main id="contenido">
       <section class="hero" id="inicio">
-        <canvas class="hero-canvas" data-hero-canvas aria-label="Escena 3D de tecnologías frontend"></canvas>
-        <div class="hero-shade" aria-hidden="true"></div>
-
-        <div class="hero-content">
-          <p class="eyebrow">Web Developer · Frontend · WordPress</p>
-          <h1>Webs claras, modernas y listas para crecer.</h1>
-          <p class="hero-copy">
-            Soy Claudia Milena Manrique Alvarado, Ingeniera Mecatrónica con formación en tecnología,
-            desarrollo web frontend y automatización. Tengo experiencia creando, configurando,
-            administrando y optimizando sitios WordPress con Elementor y WooCommerce, plataformas
-            en PHP y Laravel, e interfaces con Angular y JavaScript, con enfoque en responsive design,
-            usabilidad y SEO.
-          </p>
-          <div class="hero-actions" aria-label="Acciones principales">
-            <a class="button primary" href="#proyectos">Explorar proyectos</a>
-            <a class="button secondary" href="mailto:clau.cm77@hotmail.com">Hablemos</a>
+        <div class="hero-copy reveal">
+          <p class="kicker"><span></span> Disponible para nuevos retos profesionales</p>
+          <h1>Creo experiencias web <em>claras, útiles y escalables.</em></h1>
+          <p class="hero-intro">Desarrolladora frontend e ingeniera mecatrónica con experiencia construyendo y manteniendo productos digitales para educación y sector público.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#proyectos">Ver proyectos</a>
+            <a class="button button-ghost" href="https://wa.me/573204913658?text=Hola%20Claudia%2C%20vi%20tu%20portafolio%20y%20quisiera%20hablar%20contigo." target="_blank" rel="noreferrer" aria-label="Escribir a Claudia por WhatsApp">Escríbeme <span aria-hidden="true">↗</span></a>
           </div>
+          <ul class="quick-facts" aria-label="Resumen profesional">
+            <li><strong>Frontend</strong><span>Angular · React · JavaScript</span></li>
+            <li><strong>Web</strong><span>WordPress · PHP · Laravel</span></li>
+            <li><strong>Ubicación</strong><span>Fusagasugá, Colombia</span></li>
+          </ul>
         </div>
 
-        <aside class="hero-panel" aria-label="Resumen del perfil">
-          <div class="panel-topline">
-            <span></span>
-            <span></span>
-            <span></span>
+        <div class="hero-showcase reveal" aria-label="Vista previa de proyectos">
+          <div class="showcase-window">
+            <div class="window-bar"><span></span><span></span><span></span><small>proyecto institucional</small></div>
+            <img src="assets/projects/sanmartinpage2.png" alt="Vista del sitio de la Fundación Universitaria San Martín">
           </div>
-          <p class="panel-label">Perfil profesional</p>
-          <h2>Webs, soporte y tecnología.</h2>
-          <dl>
-            <div>
-              <dt>Web Developer</dt>
-              <dd>Más de 6 años creando sitios WordPress, tiendas WooCommerce y plataformas PHP/Laravel.</dd>
-            </div>
-            <div>
-              <dt>WordPress + Elementor</dt>
-              <dd>Sitios creativos, funcionales, administrables, responsive y orientados a conversión.</dd>
-            </div>
-            <div>
-              <dt>Angular + JavaScript</dt>
-              <dd>Más de 3 años creando interfaces modernas, dinámicas y conectadas a datos.</dd>
-            </div>
-            <div>
-              <dt>Optimización</dt>
-              <dd>Mejora de velocidad, seguridad, usabilidad, mantenimiento, SEO y soporte tecnológico.</dd>
-            </div>
-          </dl>
-        </aside>
+          <div class="floating-card card-code" aria-hidden="true"><small>Construido con</small><strong>WordPress + Elementor</strong></div>
+          <div class="floating-card card-focus" aria-hidden="true"><span>↗</span><div><small>Enfoque</small><strong>UX · Rendimiento</strong></div></div>
+        </div>
       </section>
 
-      <section class="profile-strip" id="perfil" aria-label="Especialidades principales">
-        <article>
-          <span>01</span>
-          <h2>WordPress a medida</h2>
-          <p>Más de 6 años creando sitios WordPress con Elementor, WooCommerce, multisite, formularios, dominios y contenidos.</p>
+      <section class="trust-strip" aria-label="Sectores de experiencia">
+        <p>Experiencia aplicada en</p>
+        <div><span>Educación superior</span><span>Sector público</span><span>Productos institucionales</span><span>Soporte tecnológico</span></div>
+      </section>
+
+      <section class="section projects-section" id="proyectos">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">Trabajo seleccionado</p><h2>Proyectos que muestran cómo resuelvo.</h2></div>
+          <p>Una selección de soluciones e interfaces construidas para necesidades reales, desde plataformas académicas hasta ecosistemas web institucionales.</p>
+        </div>
+
+        <article class="case case-featured reveal">
+          <div class="case-gallery gallery-campus" data-gallery>
+            <div class="gallery-track" data-gallery-track>
+              <img src="assets/projects/sanmartinpage2.png" alt="Página de la Fundación Universitaria San Martín">
+            </div>
+          </div>
+          <div class="case-content">
+            <div class="case-number">01</div>
+            <p class="eyebrow">Sitio web institucional · 2023—2024</p>
+            <h3>Experiencia web para una institución universitaria</h3>
+            <p>Diseño, construcción y actualización del sitio web de la Fundación Universitaria San Martín, desde la presentación visual hasta la administración de contenidos.</p>
+            <dl class="case-details">
+              <div><dt>Mi aporte</dt><dd>Diseño, construcción, actualización y mantenimiento</dd></div>
+              <div><dt>Tecnologías</dt><dd>WordPress, Elementor, HTML y CSS</dd></div>
+              <div><dt>Enfoque</dt><dd>Usabilidad, estructura y contenido institucional</dd></div>
+            </dl>
+          </div>
         </article>
-        <article>
-          <span>02</span>
-          <h2>Frontend moderno</h2>
-          <p>Más de 3 años creando interfaces con Angular y JavaScript, y más de 6 años construyendo soluciones con PHP y Laravel.</p>
+
+        <article class="case case-reverse reveal">
+          <div class="case-gallery gallery-city" data-gallery>
+            <div class="gallery-track" data-gallery-track>
+              <img src="assets/projects/catastro.png" alt="Sitio de Catastro Multipropósito">
+              <img src="assets/projects/observatorio.png" alt="Sitio del Observatorio Socioeconómico">
+              <img src="assets/projects/cultura.png" alt="Sitio de Cultura Fusagasugá">
+              <img src="assets/projects/saat.png" alt="Sitio de la Secretaría de Agricultura, Ambiente y Tierras">
+            </div>
+            <div class="gallery-controls">
+              <span data-gallery-status>01 / 04</span>
+              <button type="button" aria-label="Imagen anterior" data-gallery-prev>←</button>
+              <button type="button" aria-label="Imagen siguiente" data-gallery-next>→</button>
+            </div>
+          </div>
+          <div class="case-content">
+            <div class="case-number">02</div>
+            <p class="eyebrow">Ecosistema web público · 2020—2024</p>
+            <h3>Sitios conectados para distintas dependencias</h3>
+            <p>Creación, administración y mantenimiento de sitios para la Alcaldía de Fusagasugá, preservando coherencia de marca, contenido y experiencia.</p>
+            <dl class="case-details">
+              <div><dt>Mi aporte</dt><dd>Diseño, desarrollo, administración y soporte</dd></div>
+              <div><dt>Tecnologías</dt><dd>WordPress Multisite, PHP, Laravel, HTML, CSS</dd></div>
+              <div><dt>Enfoque</dt><dd>Rendimiento, seguridad y usabilidad</dd></div>
+            </dl>
+          </div>
         </article>
-        <article>
-          <span>03</span>
-          <h2>Ingeniería aplicada</h2>
-          <p>Mi formación mecatrónica, automatización industrial y soporte técnico fortalecen mi forma de resolver problemas digitales.</p>
+
+        <article class="case compact-case reveal">
+          <div class="mobile-gallery" data-gallery>
+            <div class="gallery-track" data-gallery-track>
+              <img src="assets/projects/destinofusagasuga.png" alt="Interfaz móvil Destino Fusagasugá">
+              <img src="assets/projects/micronegocioss.png" alt="Interfaz móvil Micronegocios">
+              <img src="assets/projects/vivefusaga.png" alt="Interfaz móvil Vive Fusagasugá">
+            </div>
+            <div class="gallery-controls">
+              <span data-gallery-status>01 / 03</span>
+              <button type="button" aria-label="Imagen anterior" data-gallery-prev>←</button>
+              <button type="button" aria-label="Imagen siguiente" data-gallery-next>→</button>
+            </div>
+          </div>
+          <div class="case-content">
+            <div class="case-number">03</div>
+            <p class="eyebrow">Interfaces responsivas</p>
+            <h3>Experiencias pensadas para usuarios móviles</h3>
+            <p>Muestras de interfaces para turismo, emprendimiento y servicios ciudadanos, diseñadas con una navegación directa y adaptable.</p>
+            <div class="tag-list"><span>Responsive</span><span>UI</span><span>Prototipos</span><span>Accesibilidad</span></div>
+          </div>
         </article>
       </section>
 
-      <section class="section" id="proyectos">
-        <div class="section-heading">
-          <p class="eyebrow">Proyectos</p>
-          <h2>Soluciones web que puedo construir.</h2>
-          <p>Estos bloques resumen el tipo de trabajo que ya aparece en tu hoja de vida y lo presentan como portafolio web.</p>
+      <section class="experience-section" id="experiencia">
+        <div class="experience-intro reveal">
+          <p class="eyebrow">Trayectoria</p>
+          <h2>Experiencia técnica con visión integral.</h2>
+          <p>Mi recorrido combina desarrollo frontend, gestión web, docencia y soporte. Esa mezcla me permite comprender tanto el producto como a las personas que lo usan.</p>
+          <a class="text-link" href="https://www.linkedin.com/in/claudia-milena-manrique-alvarado-503053113" target="_blank" rel="noreferrer">Ver perfil en LinkedIn ↗</a>
         </div>
-
-        <div class="filter-bar" aria-label="Filtrar proyectos">
-          <button class="filter-button active" type="button" data-filter="todos">Todos</button>
-          <button class="filter-button" type="button" data-filter="angular">Angular + Laravel</button>
-          <button class="filter-button" type="button" data-filter="wordpress">WordPress</button>
-          <button class="filter-button" type="button" data-filter="apps">Apps</button>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card featured" data-category="angular">
-            <div class="project-visual visual-dashboard">
-              <span>Laravel</span>
-              <span>PHP</span>
-              <span>Admin</span>
-            </div>
-            <div class="project-body">
-              <p class="project-type">Laravel · PHP · +6 años</p>
-              <h3>Portal Institucional Pro</h3>
-              <p>Demo de plataforma institucional para administrar contenidos, formularios, solicitudes y secciones web desde un panel claro.</p>
-              <ul>
-                <li>Panel administrativo con módulos de contenido y solicitudes.</li>
-                <li>Frontend responsive para usuarios y administradores.</li>
-                <li>Base ideal para Laravel, PHP, formularios y mantenimiento web.</li>
-              </ul>
-              <div class="project-links">
-                <a href="proyecto-laravel-php.html">Ver caso</a>
-                <a href="proyecto-laravel-php.html#demo">Demo visual</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card wordpress-showcase" data-category="wordpress">
-            <div class="wordpress-carousel" data-wp-carousel>
-              <div class="wordpress-badges" aria-hidden="true">
-                <span>CMS</span>
-                <span>SEO</span>
-                <span>Shop</span>
-              </div>
-              <div class="wordpress-carousel-track" data-wp-carousel-track>
-                <div class="wordpress-slide">
-                  <img src="assets/projects/sanmartinpage2.png" alt="Sitio WordPress Fundación Universitaria San Martín">
-                </div>
-                <div class="wordpress-slide">
-                  <img src="assets/projects/catastro.png" alt="Sitio WordPress Catastro Multipropósito">
-                </div>
-                <div class="wordpress-slide">
-                  <img src="assets/projects/nuevo amanecer.png" alt="Sitio WordPress Nuevo Amanecer">
-                </div>
-                <div class="wordpress-slide">
-                  <img src="assets/projects/saat.png" alt="Sitio WordPress Secretaría de Agricultura, Ambiente y Tierras">
-                </div>
-                <div class="wordpress-slide">
-                  <img src="assets/projects/observatorio.png" alt="Sitio WordPress Observatorio Socioeconómico de Fusagasugá">
-                </div>
-                <div class="wordpress-slide">
-                  <img src="assets/projects/solidaridad.png" alt="Sitio WordPress Oficina de Solidaridad">
-                </div>
-                <div class="wordpress-slide">
-                  <img src="assets/projects/cultura.png" alt="Sitio WordPress Cultura Fusagasugá">
-                </div>
-              </div>
-              <div class="wordpress-carousel-controls" aria-label="Controles del carrusel WordPress">
-                <button type="button" aria-label="Proyecto WordPress anterior" data-wp-carousel-prev>‹</button>
-                <span data-wp-carousel-status>1 / 7</span>
-                <button type="button" aria-label="Proyecto WordPress siguiente" data-wp-carousel-next>›</button>
-              </div>
-            </div>
-            <div class="project-body">
-              <p class="project-type">WordPress · Elementor · WooCommerce · +6 años</p>
-              <h3>Sitios WordPress adaptables</h3>
-              <p>Se desarrollan sitios en WordPress adaptables a diferentes necesidades y requerimientos: instituciones, dependencias, comercio, contenido, servicios y comunicación pública.</p>
-              <ul>
-                <li>Más de 6 años creando sitios WordPress profesionales.</li>
-                <li>Elementor, WooCommerce, multisite, formularios y contenido administrable.</li>
-                <li>Optimización de velocidad, seguridad, usabilidad y SEO.</li>
-              </ul>
-              <div class="project-links">
-                <a href="#">Demo</a>
-                <a href="#">Caso</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card apps-showcase" data-category="apps">
-            <div class="app-carousel" data-carousel>
-              <div class="app-carousel-track" data-carousel-track>
-                <img src="assets/projects/micronegocioss.png" alt="App móvil Micronegocios">
-                <img src="assets/projects/destinofusagasuga.png" alt="App móvil Destino Fusagasugá">
-                <img src="assets/projects/motoapp.png" alt="App móvil Moto App">
-                <img src="assets/projects/vivefusaga.png" alt="App móvil Vive Fusagasugá">
-                <img src="assets/projects/botonpanico.png" alt="App móvil Botón de Pánico">
-                <img src="assets/projects/cmercializapp2.png" alt="App móvil ComercializApp">
-                <img src="assets/projects/biciapp.png" alt="App móvil BiciApp">
-              </div>
-              <div class="app-carousel-controls" aria-label="Controles del carrusel de apps">
-                <button type="button" aria-label="Imagen anterior" data-carousel-prev>‹</button>
-                <span data-carousel-status>1 / 7</span>
-                <button type="button" aria-label="Imagen siguiente" data-carousel-next>›</button>
-              </div>
-            </div>
-            <div class="project-body">
-              <p class="project-type">Apps móviles · UI/UX · Frontend</p>
-              <h3>Diseño y desarrollo de apps móviles</h3>
-              <p>Se diseñan y desarrollan apps móviles funcionales, visuales y fáciles de usar para turismo, comercio, servicios, directorios y soluciones ciudadanas.</p>
-              <ul>
-                <li>Interfaces móviles para Android, PWA y prototipos funcionales.</li>
-                <li>Diseño de pantallas, navegación, formularios, listados y perfiles.</li>
-                <li>Experiencias adaptadas para usuarios finales, comercios e instituciones.</li>
-              </ul>
-              <div class="project-links">
-                <a href="#">Demo</a>
-                <a href="#">Prototipo</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="angular">
-            <div class="project-visual visual-forms">
-              <span>Forms</span>
-              <span>Roles</span>
-              <span>UX</span>
-            </div>
-            <div class="project-body">
-              <p class="project-type">Software libre · Soporte · Sistemas</p>
-              <h3>Soporte tecnológico</h3>
-              <p>Apoyo técnico en equipos, redes, servidores, actualización de software y páginas web.</p>
-              <ul>
-                <li>Administración de redes y sistemas informáticos.</li>
-                <li>Mantenimiento de equipos de cómputo y servidores.</li>
-                <li>Liderazgo en proyectos de software libre.</li>
-              </ul>
-              <div class="project-links">
-                <a href="#">Demo</a>
-                <a href="#">Código</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section stack-section" id="stack">
-        <div class="section-heading">
-          <p class="eyebrow">Habilidades</p>
-          <h2>Herramientas que uso para crear.</h2>
-        </div>
-
-        <div class="stack-grid">
-          <article>
-            <strong>Frontend web</strong>
-            <p>Más de 3 años con Angular y JavaScript, HTML5, CSS3, responsive design, usabilidad y SEO.</p>
-          </article>
-          <article>
-            <strong>Laravel y PHP</strong>
-            <p>Más de 6 años creando sitios, plataformas web, módulos, formularios y soluciones administrables.</p>
-          </article>
-          <article>
-            <strong>WordPress</strong>
-            <p>Más de 6 años creando, configurando, administrando, diseñando y manteniendo sitios personalizados.</p>
-          </article>
-          <article>
-            <strong>Elementor y WooCommerce</strong>
-            <p>Tiendas creativas y funcionales, landings, catálogos, formularios, plantillas y contenido administrable.</p>
-          </article>
-          <article>
-            <strong>Soporte y sistemas</strong>
-            <p>Mantenimiento de equipos, soporte técnico, redes, servidores, actualización de software y páginas web.</p>
-          </article>
-          <article>
-            <strong>Fortalezas</strong>
-            <p>Adaptabilidad, proactividad, resolución de problemas, aprendizaje continuo y disposición para nuevos retos.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section process-section">
-        <div>
-          <p class="eyebrow">Experiencia</p>
-          <h2>Mi recorrido profesional.</h2>
-        </div>
-        <ol class="process-list">
-          <li>
-            <span>Alcaldía Municipal de Fusagasugá · 2020-2024</span>
-            <p>Contratista en creación, administración, optimización y mantenimiento de sitios WordPress, multisite, HTML, CSS, PHP y Laravel.</p>
-          </li>
-          <li>
-            <span>Fundación Universitaria San Martín · 2023-2024</span>
-            <p>Creación, codificación y modificación del sitio web institucional desde diseño hasta funcionalidad según requerimientos.</p>
-          </li>
-          <li>
-            <span>Universidad de Cundinamarca · 2024-2025</span>
-            <p>Docente TCO, aportando experiencia técnica y acompañamiento académico en contextos de formación.</p>
-          </li>
-          <li>
-            <span>Universidad Incca de Colombia · 2022</span>
-            <p>Administración de redes y sistemas informáticos, servidores, actualización de software y páginas web.</p>
-          </li>
+        <ol class="timeline reveal">
+          <li><div class="timeline-date">2024—2026</div><div><h3>Desarrolladora Frontend</h3><p>Fundación Universitaria San Martín</p><span>Angular · JavaScript · Sistemas académicos</span></div></li>
+          <li><div class="timeline-date">2024—2025</div><div><h3>Docente TCO</h3><p>Universidad de Cundinamarca</p><span>Pensamiento algorítmico · Ingeniería</span></div></li>
+          <li><div class="timeline-date">2020—2024</div><div><h3>Contratista web</h3><p>Alcaldía Municipal de Fusagasugá</p><span>WordPress Multisite · PHP · Laravel</span></div></li>
+          <li><div class="timeline-date">2023—2024</div><div><h3>Contratista web</h3><p>Fundación Universitaria San Martín</p><span>Diseño · Desarrollo · Mantenimiento</span></div></li>
+          <li><div class="timeline-date">2022</div><div><h3>Infraestructura tecnológica</h3><p>Universidad INCCA de Colombia</p><span>Redes · Servidores · Sistemas</span></div></li>
         </ol>
       </section>
 
-      <section class="contact-section" id="contacto">
-        <div>
-          <p class="eyebrow">Contacto</p>
-          <h2>Hablemos de tu próxima web.</h2>
-          <p>Perfil orientado a desarrollo web, administración de sitios, optimización SEO, soporte tecnológico y soluciones digitales responsive.</p>
+      <section class="section profile-section" id="perfil">
+        <div class="profile-copy reveal">
+          <p class="eyebrow">Sobre mí</p>
+          <h2>Ingeniería, diseño y tecnología al servicio de problemas reales.</h2>
+          <p>Soy ingeniera mecatrónica y especialista en automatización de procesos industriales. En desarrollo web encontré el punto de encuentro entre pensamiento lógico, diseño y comunicación.</p>
+          <p>Trabajo con atención al detalle, capacidad de adaptación y una mirada orientada al usuario. También he acompañado procesos de formación universitaria en pensamiento algorítmico y fundamentos de ingeniería.</p>
         </div>
-        <div class="contact-actions">
-          <a class="button primary" href="mailto:clau.cm77@hotmail.com">clau.cm77@hotmail.com</a>
-          <a class="button secondary dark" href="https://www.linkedin.com/in/claudia-milena-manrique-alvarado-503053113" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a class="button secondary dark" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+        <div class="skills-panel reveal">
+          <div><span>01</span><h3>Frontend</h3><p>Angular, React, JavaScript, HTML5, CSS3 y diseño responsivo.</p></div>
+          <div><span>02</span><h3>Plataformas web</h3><p>WordPress, Elementor, PHP, Laravel y WordPress Multisite.</p></div>
+          <div><span>03</span><h3>Herramientas</h3><p>Git, GitHub, GitLab, administración de contenidos y soporte.</p></div>
+          <div><span>04</span><h3>Fortalezas</h3><p>Resolución de problemas, proactividad, adaptabilidad y comunicación.</p></div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contacto">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Construyamos algo útil</p>
+          <h2>¿Tienes un reto web en mente?</h2>
+          <p>Estoy interesada en oportunidades de desarrollo frontend, productos digitales y gestión de plataformas web.</p>
+        </div>
+        <div class="contact-actions reveal">
+          <a class="button button-light" href="mailto:clau.cm77@hotmail.com">clau.cm77@hotmail.com <span>↗</span></a>
+          <a href="https://wa.me/573204913658?text=Hola%20Claudia%2C%20vi%20tu%20portafolio%20y%20quisiera%20hablar%20contigo." target="_blank" rel="noreferrer" aria-label="Contactar a Claudia por WhatsApp">WhatsApp: +57 320 491 3658 ↗</a>
+          <a href="https://github.com/claucm" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/claudia-milena-manrique-alvarado-503053113" target="_blank" rel="noreferrer">LinkedIn ↗</a>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>© <span data-year></span> Claudia Milena Manrique Alvarado. Frontend Web Developer.</p>
-      <a href="#inicio">Volver arriba</a>
+      <p>© <span data-year></span> Claudia Manrique</p>
+      <p>Desarrolladora Frontend · Fusagasugá, Colombia</p>
+      <a href="#inicio">Volver arriba ↑</a>
     </footer>
-
-    <script type="module" src="script.js?v=3d5"></script>
+    <script src="script.js?v=5" defer></script>
   </body>
 </html>
