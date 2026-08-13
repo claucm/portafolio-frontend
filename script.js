@@ -44,6 +44,27 @@ document.querySelectorAll("[data-gallery]").forEach((gallery) => {
   render();
 });
 
+const previewDialog = document.querySelector("[data-preview-dialog]");
+const previewImage = previewDialog?.querySelector("[data-preview-image]");
+const previewTitle = previewDialog?.querySelector("[data-preview-title]");
+const previewDescription = previewDialog?.querySelector("[data-preview-description]");
+
+document.querySelectorAll("[data-preview]").forEach((project) => {
+  project.addEventListener("click", () => {
+    if (!previewDialog || !previewImage || !previewTitle || !previewDescription) return;
+    previewImage.src = project.dataset.previewImage;
+    previewImage.alt = project.querySelector("img")?.alt || "Vista ampliada del proyecto";
+    previewTitle.textContent = project.dataset.previewTitle;
+    previewDescription.textContent = project.dataset.previewDescription;
+    previewDialog.showModal();
+  });
+});
+
+previewDialog?.querySelector("[data-preview-close]")?.addEventListener("click", () => previewDialog.close());
+previewDialog?.addEventListener("click", (event) => {
+  if (event.target === previewDialog) previewDialog.close();
+});
+
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
     if (entry.isIntersecting) {

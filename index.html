@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=4">
+    <link rel="stylesheet" href="styles.css?v=6">
   </head>
   <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -137,6 +137,58 @@
             <div class="tag-list"><span>Responsive</span><span>UI</span><span>Prototipos</span><span>Accesibilidad</span></div>
           </div>
         </article>
+
+        <section class="project-library reveal" aria-labelledby="project-library-title">
+          <div class="library-heading">
+            <div>
+              <p class="eyebrow">Más soluciones desarrolladas</p>
+              <h3 id="project-library-title">Un recorrido visual por proyectos reales.</h3>
+            </div>
+            <p>Plataformas institucionales, herramientas internas y aplicaciones para servicios ciudadanos. Selecciona una imagen para verla en detalle.</p>
+          </div>
+
+          <div class="project-grid">
+            <button class="project-tile project-tile-wide" type="button" data-preview data-preview-image="assets/projects/aula.png" data-preview-title="Aula virtual en Moodle" data-preview-description="Plataforma educativa para centralizar cursos virtuales, contenidos y procesos de formación ciudadana.">
+              <img src="assets/projects/aula.png" alt="Vista del aula virtual de Fusagasugá en Moodle" loading="lazy">
+              <span class="project-tile-copy"><strong>Aula virtual</strong><small>Moodle · Educación digital</small></span>
+            </button>
+
+            <button class="project-tile project-tile-wide" type="button" data-preview data-preview-image="assets/projects/intranet.png" data-preview-title="Intranet institucional" data-preview-description="Portal interno para organizar procesos, información institucional y acceso a sistemas de la Alcaldía.">
+              <img src="assets/projects/intranet.png" alt="Vista de la intranet institucional de la Alcaldía de Fusagasugá" loading="lazy">
+              <span class="project-tile-copy"><strong>Intranet institucional</strong><small>Arquitectura de información · Administración web</small></span>
+            </button>
+
+            <button class="project-tile" type="button" data-preview data-preview-image="assets/projects/crm.png" data-preview-title="CRM de contratación" data-preview-description="Interfaz de acceso para apoyar el seguimiento de actividades, metas y cuentas de cobro de contratistas.">
+              <img src="assets/projects/crm.png" alt="Pantalla de acceso del CRM para contratistas" loading="lazy">
+              <span class="project-tile-copy"><strong>CRM de contratación</strong><small>Aplicación interna · Gestión</small></span>
+            </button>
+
+            <button class="project-tile" type="button" data-preview data-preview-image="assets/projects/nuevo amanecer.png" data-preview-title="Fundación Nuevo Amanecer" data-preview-description="Sitio institucional orientado a comunicar programas sociales, servicios e impacto comunitario.">
+              <img src="assets/projects/nuevo amanecer.png" alt="Sitio web de la Fundación Nuevo Amanecer" loading="lazy">
+              <span class="project-tile-copy"><strong>Nuevo Amanecer</strong><small>WordPress · Sitio institucional</small></span>
+            </button>
+
+            <button class="project-tile project-tile-tall" type="button" data-preview data-preview-image="assets/projects/cmercializapp2.png" data-preview-title="ComercializApp" data-preview-description="Experiencia móvil para visibilizar comercios, productos y servicios locales de forma clara y cercana.">
+              <img src="assets/projects/cmercializapp2.png" alt="Interfaz móvil de ComercializApp" loading="lazy">
+              <span class="project-tile-copy"><strong>ComercializApp</strong><small>Diseño móvil · Comercio local</small></span>
+            </button>
+
+            <button class="project-tile project-tile-tall" type="button" data-preview data-preview-image="assets/projects/botonpanico.png" data-preview-title="Botón de pánico" data-preview-description="Prototipo móvil para solicitar ayuda y compartir información de ubicación ante una emergencia.">
+              <img src="assets/projects/botonpanico.png" alt="Interfaz móvil de la aplicación Botón de pánico" loading="lazy">
+              <span class="project-tile-copy"><strong>Botón de pánico</strong><small>UX móvil · Servicio ciudadano</small></span>
+            </button>
+
+            <button class="project-tile project-tile-tall" type="button" data-preview data-preview-image="assets/projects/biciapp.png" data-preview-title="BiciApp" data-preview-description="Propuesta de interfaz móvil enfocada en movilidad sostenible y comunidad ciclista.">
+              <img src="assets/projects/biciapp.png" alt="Interfaz móvil de BiciApp" loading="lazy">
+              <span class="project-tile-copy"><strong>BiciApp</strong><small>Movilidad · Aplicación móvil</small></span>
+            </button>
+
+            <button class="project-tile project-tile-tall" type="button" data-preview data-preview-image="assets/projects/pigap.png" data-preview-title="PIGAP" data-preview-description="Formulario móvil para reportar y georreferenciar solicitudes relacionadas con el alumbrado público.">
+              <img src="assets/projects/pigap.png" alt="Formulario móvil del sistema PIGAP" loading="lazy">
+              <span class="project-tile-copy"><strong>PIGAP</strong><small>Formularios · Gestión urbana</small></span>
+            </button>
+          </div>
+        </section>
       </section>
 
       <section class="experience-section" id="experiencia">
@@ -190,6 +242,17 @@
       <p>Desarrolladora Frontend · Fusagasugá, Colombia</p>
       <a href="#inicio">Volver arriba ↑</a>
     </footer>
-    <script src="script.js?v=5" defer></script>
+
+    <dialog class="project-preview" data-preview-dialog aria-labelledby="preview-title">
+      <button class="preview-close" type="button" aria-label="Cerrar vista ampliada" data-preview-close>×</button>
+      <div class="preview-media"><img src="" alt="" data-preview-image></div>
+      <div class="preview-copy">
+        <p class="eyebrow">Proyecto seleccionado</p>
+        <h2 id="preview-title" data-preview-title></h2>
+        <p data-preview-description></p>
+      </div>
+    </dialog>
+
+    <script src="script.js?v=6" defer></script>
   </body>
 </html>
